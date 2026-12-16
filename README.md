@@ -1,8 +1,8 @@
 # Posterity SQL
 
-> A PostgreSQL client with a schema workbench.
+**A PostgreSQL client with a schema workbench**
 
-**Coming soon to the App Store**
+> Coming soon to the App Store
 
 Posterity SQL is a database tool for people who want to understand their database, not just query it. It brings a connection manager, a live dashboard, a tabbed SQL editor with editable results, a schema-aware AI assistant, an interactive schema diagram, and a full table-properties editor into one focused macOS app.
 
@@ -52,7 +52,7 @@ No server handy? Open the built-in, read-only demo database and explore every fe
 
 ## Availability
 
-Posterity SQL is coming soon to the App Store. Until then, follow along here or at [kuyawa.net](https://kuyawa.net/apps/posterity).
+Posterity SQL is coming soon to the App Store. Until then, follow along here or at [kuyawa.net](https://kuyawa.net/apps/posterity)
 
 ---
 
