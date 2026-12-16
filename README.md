@@ -1,8 +1,8 @@
 # Posterity SQL
 
-**Coming soon to the App Store**
-
 > A PostgreSQL client with a schema workbench.
+
+**Coming soon to the App Store**
 
 Posterity SQL is a database tool for people who want to understand their database, not just query it. It brings a connection manager, a live dashboard, a tabbed SQL editor with editable results, a schema-aware AI assistant, an interactive schema diagram, and a full table-properties editor into one focused macOS app.
 
@@ -20,32 +20,26 @@ No server handy? Open the built-in, read-only demo database and explore every fe
 
 ## Screenshots
 
-### Try it without a server
 ![Posterity SQL start screen offering Add new connection, Go to Dashboard, and Open Demo Database](screenshots/01-main-view.png)
 
 *Open the built-in read-only demo database, add a PostgreSQL connection, or jump straight to the dashboard.*
 
-### Your database at a glance
 ![Posterity SQL dashboard showing object counts, health cards, and the largest tables](screenshots/02-dashboard.png)
 
 *Schema, object, and row counts plus health checks and the largest tables.*
 
-### Results you can edit
 ![Posterity SQL query tab with an editable customers data grid](screenshots/03-data-grid.png)
 
 *The SQL editor and editable results grid: typed cells, read/write control, and primary-key updates.*
 
-### Ask your schema
 ![Posterity SQL AI assistant explaining a schema table by table](screenshots/04-ai-assistant.png)
 
 *The schema-aware AI assistant: ask about your schema, a query, or a plan.*
 
-### See the whole shape
 ![Posterity SQL schema diagram showing tables and their relationships](screenshots/05-schema-diagram.png)
 
 *The schema diagram: every table and relationship in one view.*
 
-### Every detail, in place
 ![Posterity SQL table properties editor with columns, indexes, constraints, triggers, and SQL tabs](screenshots/06-properties.png)
 
 *Table properties: column definitions, indexes, constraints, triggers, and SQL in one editor.*
