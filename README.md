@@ -52,8 +52,8 @@ No server handy? Open the built-in, read-only demo database and explore every fe
 
 ## Availability
 
-Posterity SQL is coming soon to the App Store. Until then, follow along here or at [kuyawa.net](https://kuyawa.net).
+Posterity SQL is coming soon to the App Store. Until then, follow along here or at [kuyawa.net](https://kuyawa.net/apps/posterity).
 
 ---
 
-Built by [Kuyawa](https://kuyawa.net)
+Built with ♥️ by DeepSeek
